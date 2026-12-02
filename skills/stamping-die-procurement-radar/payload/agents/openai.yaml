@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "冲压模具招投标商机查询"
+display_name_en: "Stamping Die Opportunity Search"
+short_description: "发现冲压模具线索并按原文核验"
+description: "查询冲压模具招采公告，区分模具设计制造、维修和冲压件采购；默认全国近30天第1页、每页10条，分析默认近6个月且最多5页样本。"
+default_prompt: "使用 $stamping-die-procurement-radar 查找冲压模具招采线索，按公告核验业务和采购范围。"
+examples_zh:
+  - "查全国近30天冲压模具采购公告，先看第1页。"
+  - "查江苏冲压模具项目，区分模具制造、维修和冲压件采购。"
+  - "分析近6个月冲压模具采购公告的地区分布，说明样本范围和限制。"
+examples_en:
+  - "Find nationwide stamping die procurement notices from the past 30 days, starting with page one."
+  - "Find stamping die projects in Jiangsu, distinguishing die manufacture, repair and stamped parts procurement."
+  - "Analyze the regional distribution of stamping die procurement notices over six months, stating sample limits."
+interface:
+  display_name: "冲压模具招投标商机查询"
+  short_description: "发现冲压模具线索并按原文核验"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $stamping-die-procurement-radar 查找冲压模具招采线索。"
